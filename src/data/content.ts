@@ -7,6 +7,8 @@ import type {
   Alum,
   Contact,
   Course,
+  FundingStat,
+  Grant,
   MediaItem,
   Person,
   Profile,
@@ -88,7 +90,7 @@ export const currentMembers: Person[] = [
   { name: 'Elizabeth Arthur', detail: 'PhD, vehicle detection, classification & active learning' },
   { name: 'Hang Du', detail: 'PhD, 3D reconstruction' },
   { name: 'Arthur Mukwaya', detail: 'PhD, connected & autonomous vehicles' },
-  { name: 'David Kesse', detail: 'AI & intelligent transportation systems' },
+  { name: 'David Kesse', detail: 'PhD, AI & intelligent transportation systems' },
 ];
 
 export const alumni: Alum[] = [
@@ -104,7 +106,6 @@ export const peopleNote =
   'Through the NSF CAREER program alone, the lab has trained about 20 graduate and 26 undergraduate researchers, ' +
   'and runs a summer AI boot camp for high-school students with MoDOT and the FHWA National Summer Transportation Institute.';
 
-// TODO: add course numbers/titles you teach. "CVENG 8160" comes from the lab GitHub; confirm its title.
 export const courses: Course[] = [
   {
     code: 'CV_ENG 3100',
@@ -114,7 +115,7 @@ export const courses: Course[] = [
       'intersection control, travel demand, and safety — the foundation for planning and operating modern road networks.',
   },
   {
-    code: 'NEW',
+    code: 'CVENG 4160/7160',
     title: 'Urban Transportation Data Science',
     description:
       'A permanent course developed through the NSF CAREER program, teaching students to collect, process, and model ' +
@@ -122,9 +123,95 @@ export const courses: Course[] = [
   },
   {
     code: 'CVENG 8160',
-    title: 'Graduate course (title to confirm)',
+    title: 'Advanced Research Methods',
     description:
       'Graduate coursework in AI and data analytics for transportation, with hands-on projects published on the lab GitHub.',
+  },
+];
+
+/** Source: Funded Research Grants section of the CV (public/cv.pdf). Update both together. */
+export const fundingStats: FundingStat[] = [
+  { value: '$8.2M', label: 'Total funded research' },
+  { value: '$4.5M', label: 'As principal investigator' },
+  { value: '24', label: 'Funded projects since 2018' },
+];
+
+export const sponsors: string[] = [
+  'Missouri Department of Transportation',
+  'National Science Foundation',
+  'Federal Highway Administration',
+  'U.S. Department of Transportation',
+  'St. Charles County Government',
+  'City of Kansas City, Missouri',
+  'Illinois Tollway',
+  'Wisconsin Department of Transportation',
+  'Smart Work Zone Deployment Initiative',
+  'Toyota',
+];
+
+export const grants: Grant[] = [
+  {
+    sponsor: 'Missouri Department of Transportation',
+    title: 'Establishment of a Public-Private Transportation Data Exchange Center',
+    amount: '$1,200,000',
+    role: 'PI',
+    years: '2025–2026',
+  },
+  {
+    sponsor: 'Missouri Department of Transportation',
+    title: 'TITAN – Phase 3',
+    amount: '$778,640',
+    role: 'PI',
+    years: '2025–2028',
+  },
+  {
+    sponsor: 'Missouri Department of Transportation',
+    title: 'Accurate Collection and Reporting of Worker Presence in Work Zones',
+    amount: '$300,000',
+    role: 'Co-PI',
+    years: '2025–2026',
+  },
+  {
+    sponsor: 'National Science Foundation',
+    title: 'CAREER: Interactive and Explainable AI for Next-Gen Transportation Systems Management',
+    amount: '$500,187',
+    role: 'PI',
+    years: '2021–2026',
+  },
+  {
+    sponsor: 'Missouri Department of Transportation',
+    title: 'Automated TMA Warning System',
+    amount: '$396,533',
+    role: 'PI',
+    years: '2023–2025',
+  },
+  {
+    sponsor: 'Missouri Department of Transportation',
+    title: 'TITAN: An Interactive Web-based Platform for Transportation Data Integration and Analytics – Phase II',
+    amount: '$449,932',
+    role: 'PI',
+    years: '2021–2025',
+  },
+  {
+    sponsor: 'St. Charles County Government',
+    title: 'DASH: An Integrated Warehouse for Data Sharing and Analytics',
+    amount: '$1,500,000',
+    role: 'PI',
+    years: '2020–2023',
+  },
+  {
+    sponsor: 'Federal Highway Administration',
+    title: 'DeepInsight: Deep Extraction of Driver State from Naturalistic Driving Dataset',
+    amount: '$1,050,000',
+    role: 'MU PI · led by Iowa State University',
+    years: '2020–2023',
+  },
+  {
+    sponsor: 'U.S. Department of Transportation',
+    title: 'Preparing Local Governments for Automated Driving Systems: Implementing WZDx in St. Charles County, Missouri',
+    amount: '$100,000',
+    role: 'PI',
+    years: '2021–2022',
   },
 ];
 

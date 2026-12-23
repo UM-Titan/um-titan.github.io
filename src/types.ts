@@ -40,6 +40,19 @@ export interface Course {
   description: string;
 }
 
+export interface FundingStat {
+  value: string;
+  label: string;
+}
+
+export interface Grant {
+  sponsor: string;
+  title: string;
+  amount: string;
+  role: string;
+  years: string;
+}
+
 export interface Recognition {
   year: string;
   title: string;

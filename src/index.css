@@ -460,6 +460,78 @@ h3 {
   font-size: 15.5px;
 }
 
+/* Funding */
+.funding-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 22px;
+  margin: 0 0 52px;
+}
+.funding-stats > div {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 26px;
+  background: var(--black);
+  color: var(--on-dark);
+  border-left: 5px solid var(--gold);
+}
+.funding-stats dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 44px;
+  line-height: 1.1;
+  color: var(--gold);
+}
+.funding-stats dt {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--on-dark-muted);
+}
+.funding-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 56px;
+}
+.grants {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.grants li {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+.grants__years {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--gold-deep);
+}
+.grants li > div {
+  display: flex;
+  flex-direction: column;
+}
+.grants .muted {
+  font-size: 14px;
+}
+@media (max-width: 960px) {
+  .funding-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .grants li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
 /* Service */
 .service-list {
   list-style: none;
